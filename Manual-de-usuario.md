@@ -1,0 +1,2 @@
+
+BarAPP es una herramienta para gestionar comandas de hosteleria de forma rapida. Este manual explica como usar la aplicacion para tomar pedidos, organizar mesas y visualizar tickets de venta sin complicaciones.
