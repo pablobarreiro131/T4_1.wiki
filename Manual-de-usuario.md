@@ -1,7 +1,5 @@
 # BarAPP
 
----
-
 ## Portada
 - **Versión:** 1.0
 - **Fecha:** 19/01/2026
@@ -10,120 +8,53 @@
 
 ---
 
-## Índice
-1. [Portada](#Portada)
+## Indice
+1. [Funcionamiento de la app](#funcionamiento-de-la-app)
+2. [Identificacion de pedidos y mesas](#identificacion-de-pedidos-y-mesas)
+3. [Guardar y perdida de datos](#guardar-y-perdida-de-datos)
+4. [Preguntas frecuentes](#preguntas-frecuentes)
+5. [Contacto y soporte](#contacto-y-soporte)
 
 ---
+
 ## Funcionamiento de la app
 
 ### 1. Ver Todos los Pedidos (Pantalla Principal)
-
-Al abrir la aplicación verás todos los pedidos en formato de tickets:
-
-- Cada ticket muestra el número de pedido, la mesa y los productos
-- Toca cualquier ticket para ver el resumen completo
-- Usa el botón "+" arriba a la derecha para crear un nuevo pedido
-
----
+Al abrir la aplicación veras todos los pedidos en formato de tickets:
+* Cada ticket muestra el numero de pedido, la mesa y los productos.
+* Toca cualquier ticket para ver el resumen completo.
+* Pulsar el botón "+" arriba a la derecha para crear un nuevo pedido.
 
 ### 2. Crear un Nuevo Pedido
-
-**Paso 1: Asignar Mesa**
-- Escribe el nombre o número de la mesa (ejemplo: "Mesa 1")
-- Este campo es obligatorio
-
-**Paso 2: Añadir Productos**
-- Toca el botón "Añadir Producto"
-- Se abrirá la lista de productos disponibles
-- Cuando vuelvas, verás los productos que seleccionaste
-
-**Paso 3: Guardar**
-- **"Ver Resumen"**: Muestra cómo quedará el pedido sin guardarlo
-- **"Guardar Pedido"**: Crea el pedido definitivamente
-
-**Importante:** Ambos botones están siempre activos. Si falta información (mesa o productos), verás un mensaje indicando qué falta.
-
----
+* **Paso 1: Asignar Mesa.** Escribe el nombre o numero de la mesa. Este campo es obligatorio.
+* **Paso 2: Añadir Productos.** Toca el botón "Añadir Producto". Se abrirá la lista por categorias.
+* **Paso 3: Guardar.** "Ver Resumen" muestra el ticket sin guardar; "Guardar Pedido" lo crea definitivamente.
 
 ### 3. Seleccionar Productos
-
-En esta pantalla verás todos los productos disponibles organizados por categorías (Bebidas, Entrantes, Platos principales, Postres).
-
-**Cómo añadir productos:**
-- Toca el botón **"+"** para añadir una unidad
-- Toca el botón **"-"** para quitar una unidad
-- El número del centro muestra cuántas unidades llevas
-
-**¡Atención!** Si reduces la cantidad a 0, el producto desaparece completamente del pedido.
-
-**Diferencia importante:**
-- **Productos diferentes**: Si tienes Coca Cola y Cerveza = 2 productos
-- **Total de unidades**: Si tienes 5 Coca Colas y 3 Cervezas = 8 unidades
-
-El botón "Añadir Producto" en la pantalla anterior muestra el número de productos diferentes (2), no las unidades totales (8).
+* Usa "+" para añadir y "-" para quitar unidades.
+* Si reduces la cantidad a 0, el producto desaparece del pedido.
+* El botón de confirmación muestra el numero de productos diferentes seleccionados.
 
 ---
 
-### 4. Identificación de Pedidos y Mesas
+## Identificación de pedidos y mesas
 
-**Número de Pedido:**
-- Lo asigna automáticamente el sistema (#1, #2, #3...)
-- No se puede cambiar
-- Es único para cada pedido
-
-**ID de Mesa:**
-- Lo escribes tú (puede ser cualquier texto)
-- Puedes usar el mismo nombre para varios pedidos
-- Ejemplo: "Mesa 5" puede tener 3 pedidos diferentes (#1, #2, #3)
-
-**¿Por qué varios pedidos en la misma mesa?**
-- Primera ronda de bebidas → Pedido #1
-- Más tarde piden comida → Pedido #2
-- Después piden postres → Pedido #3
+### 4. Numero de Pedido e ID de Mesa
+* **Numero de Pedido:** Se le asigna automaticamente el sistema (#1, #2...). Es único y no se puede cambiar.
+* **ID de Mesa:** El id de mesa lo escribe el usuario.
 
 ---
 
-### 5. Guardar y Pérdida de Datos
+## Preguntas frecuentes
 
-**MUY IMPORTANTE:**
-
-**Lo que SÍ se guarda (mientras la app está abierta):**
-- Todos los pedidos que crees
-- Los productos que selecciones (al tocar "Aceptar")
-
-**Lo que NO se guarda (se PIERDE al cerrar la app):**
-- Todos los pedidos creados
-- Todo vuelve a cero cuando cierras y abres la aplicación
-
-**Recomendaciones:**
-- Si necesitas guardar un pedido importante, toma una captura de pantalla
-- Completa siempre el pedido antes de salir de la pantalla
-- Si sales sin tocar "Aceptar" en selección de productos, pierdes los cambios
+* **¿Puedo editar un pedido ya guardado?** No, una vez guardado debes crear uno nuevo si hay cambios.
+* **¿Por que se borra todo al cerrar la app?** La aplicación funciona de forma local y temporal para mayor rapidez.
+* **¿Hay limite de mesas?** No, puedes escribir el identificador de mesa que prefieras.
+* **¿Necesito conexión a internet?** No, la app funciona sin red.
 
 ---
 
-### 6. Botones Siempre Activos
+## Contacto y soporte
 
-Los botones NO se desactivan cuando falta información. Esto es intencional.
-
-**Ventaja:** Siempre puedes tocar el botón y el sistema te dice exactamente qué falta:
-- "Debe asignar una mesa"
-- "Debe añadir al menos un producto"
-- "Debe asignar mesa y productos"
-
-Es mejor recibir un mensaje claro que tener un botón gris sin explicación.
-
----
-
-### 7. Resumen del Pedido
-
-Esta pantalla muestra el pedido completo en formato de ticket de compra:
-
-- Número de pedido y mesa en la parte superior
-- Lista de productos con formato: "2x Coca Cola .......... 4.00€"
-- Total del pedido al final
-- Diseño con bordes dentados simulando papel de ticket
-
-**Navegación:** Usa el botón de retroceso para volver a la pantalla anterior.
-
-
+* **Desarrollador:** Pablo Barreiro Iglesias
+* **Email:** pablobarreiro131@gmail.com
