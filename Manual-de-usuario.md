@@ -50,7 +50,6 @@ Al abrir la aplicación veras todos los pedidos en formato de tickets:
 * **¿Puedo editar un pedido ya guardado?** No, una vez guardado debes crear uno nuevo si hay cambios.
 * **¿Por que se borra todo al cerrar la app?** La aplicación funciona de forma local y temporal para mayor rapidez.
 * **¿Hay limite de mesas?** No, puedes escribir el identificador de mesa que prefieras.
-* **¿Necesito conexión a internet?** No, la app funciona sin red.
 
 ---
 
